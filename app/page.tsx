@@ -37,7 +37,7 @@ export default async function Home() {
             className="w-full border px-3 py-2 outline-none resize-none"
           />
 
-          <button type="submit" className="w-full bg-blue-600 text-white py-2">
+          <button type="submit" className="w-full bg-green-600 text-white py-2">
             Create
           </button>
         </form>
